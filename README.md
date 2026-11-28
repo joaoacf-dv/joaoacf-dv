@@ -26,6 +26,10 @@ Profissional de tecnologia com atuação na interseção entre infraestrutura de
 
 ## Trabalhos selecionados
 
+### [SERENYA — Restaurant Management & Operations Platform](https://joaoacf-dv.github.io/portfolio-tecnico/cases/serenya.html)
+
+Plataforma de gestão e operação de restaurantes com React, TypeScript, Node.js e PostgreSQL. Integra salão, cozinha e caixa, com conciliação financeira, integrações externas e distribuição gerenciada para Windows.
+
 ### [CIOP Manager AD — Gestão de Identidades](https://joaoacf-dv.github.io/portfolio-tecnico/cases/ciop-manager-ad.html)
 
 Aplicação desktop Windows desenvolvida em Qt/C++ com backend PowerShell para fluxos controlados de gestão de identidades Active Directory. Inclui engenharia de empacotamento MSI/WiX, verificação de RSAT, rastreabilidade de ações e validação automatizada em CI. Case público sanitizado; sistema implantado em ambiente institucional.
