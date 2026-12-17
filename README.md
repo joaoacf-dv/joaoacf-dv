@@ -26,6 +26,10 @@ Profissional de tecnologia com atuação na interseção entre infraestrutura de
 
 ## Trabalhos selecionados
 
+### [CIOP Terminal — Central de Operações e Suporte](https://joaoacf-dv.github.io/portfolio-tecnico/cases/ciop-terminal.html)
+
+Aplicação desktop Windows que centraliza sistemas, autenticação de rede e rotinas de suporte em uma interface Electron, com mecanismo Python e automação PowerShell. Inclui instalador MSI preparado para distribuição por GPO e validação automatizada em Windows. [Repositório do projeto](https://github.com/joaoacf-dv/ciopterminal).
+
 ### [SERENYA — Restaurant Management & Operations Platform](https://joaoacf-dv.github.io/portfolio-tecnico/cases/serenya.html)
 
 Plataforma de gestão e operação de restaurantes com React, TypeScript, Node.js e PostgreSQL. Integra salão, cozinha e caixa, com conciliação financeira, integrações externas e distribuição gerenciada para Windows.
