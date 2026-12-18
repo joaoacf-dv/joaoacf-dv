@@ -26,6 +26,10 @@ Profissional de tecnologia com atuação na interseção entre infraestrutura de
 
 ## Trabalhos selecionados
 
+### [CIOP — Monitoramento Operacional](https://joaoacf-dv.github.io/portfolio-tecnico/cases/ciop-monitoramento.html)
+
+Painel de observabilidade em Grafana e Zabbix que reúne os equipamentos por setor em uma interface SVG. Distingue falhas de leituras ausentes ou vencidas e permite validar mudanças no inventário antes de atualizar a tela.
+
 ### [CIOP Terminal — Central de Operações e Suporte](https://joaoacf-dv.github.io/portfolio-tecnico/cases/ciop-terminal.html)
 
 Aplicação desktop Windows que centraliza sistemas, autenticação de rede e rotinas de suporte em uma interface Electron, com mecanismo Python e automação PowerShell. Inclui instalador MSI preparado para distribuição por GPO e validação automatizada em Windows.
